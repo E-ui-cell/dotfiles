@@ -1,0 +1,24 @@
+# Secrets & local overrides
+.env
+.env.*
+*.secret
+*.key
+*.pem
+*credentials*
+*tokens*
+
+# Browser profile / cache / runtime data
+portable_data/
+User Data/
+Cache/
+Code Cache/
+GPUCache/
+*.sqlite
+*.db
+
+# OS & logs
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log
+*.tmp
