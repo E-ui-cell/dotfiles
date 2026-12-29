@@ -1,47 +1,39 @@
 # dotfiles
 
-Personal cross-platform dotfiles, automation scripts (`.cmd`, `.bat`, `.ps1`, `.sh`, `.js`, `.py`), browser configs/userscripts, Windows registry tweaks (`.reg`), and quick references.
+OS configs, system tweaks, browser setups, automation tools, and quick references — organized by **platform and purpose**, not language.
 
 ## Structure
 
 ```text
 dotfiles/
-├── apps/                       # Per-program configs & dotfiles
-│   ├── browsers/
-│   │   ├── supermium/          # Flags, launch scripts, prefs, extension lists
-│   │   ├── chromium/           # Shared Chromium policies, flags, notes
-│   │   └── firefox/            # user.js, userChrome.css, policies
-│   ├── git/                    # .gitconfig, global ignore, aliases
-│   ├── shells/
-│   │   ├── cmd/                # Autorun, doskey macros, prompt tweaks
-│   │   ├── powershell/         # $PROFILE, modules, helper functions
-│   │   └── bash/               # .bashrc, .bash_aliases, WSL / Termux configs
-│   ├── editors/                # VS Code, Notepad++, Neovim, etc.
-│   └── terminal/               # Windows Terminal, ConEmu, tmux, etc.
-├── scripts/                    # Standalone reusable automation scripts
-│   ├── cmd/                    # .cmd / .bat launchers and wrappers
-│   ├── powershell/             # .ps1 system, env, and tool scripts
-│   ├── bash/                   # .sh scripts for Linux, WSL, Git Bash, Termux
-│   ├── js/                     # Node.js / bookmarklet / CLI scripts
-│   └── python/                 # .py utility scripts
-├── userscripts/                # Tampermonkey / Violentmonkey (*.user.js)
-│   ├── global/                 # Cross-site scripts (performance, UI, QoL)
-│   ├── ai-chats/               # AI Studio, Arena, ChatGPT, Claude, Gemini
-│   └── sites/                  # Site-specific tweaks (GitHub, YouTube, etc.)
-├── registry/                   # Windows .reg tweaks (modular & reversible)
-│   ├── explorer/               # Context menus, folder views, hidden files
-│   ├── system/                 # Env vars, services, startup, UAC, long paths
-│   ├── performance/            # Visual effects, animations, priority tweaks
-│   ├── privacy/                # Telemetry, tracking, background bloat off
-│   ├── theming/                # Dark mode, fonts, desktop visual tweaks
-│   └── revert/                 # Rollback .reg files matching each tweak
-├── bootstrap/                  # Fresh-machine / browser / feature setup
-│   ├── windows/                # Windows setup entrypoints (.cmd / .ps1)
-│   ├── linux/                  # Linux / Termux / WSL setup (.sh)
-│   └── packages/               # winget, scoop, choco, apt, npm lists
-├── docs/                       # Quick references & cheatsheets
-│   ├── cheatsheets/            # CMD, PowerShell, Git, gh CLI, Bash, etc.
-│   ├── browser-flags/          # Supermium / Chromium switch references
-│   └── registry-notes/         # Key paths, DWORDs, OS-version notes
-└── templates/                  # Starter skeletons (.cmd, .ps1, .sh, .reg, .user.js)
+├── windows/                        # Windows settings, themes & PATH tools
+│   ├── settings/
+│   │   ├── regfiles/               # Modular .reg tweaks by category
+│   │   │   ├── explorer/           # Context menus, folder views, hidden files
+│   │   │   ├── system/             # Env vars, services, startup, UAC, long paths
+│   │   │   ├── performance/        # Animations, visual effects, priority
+│   │   │   ├── privacy/            # Telemetry, tracking, background bloat
+│   │   │   └── revert/             # Clean rollback .reg files
+│   │   └── shell/                  # PowerShell profile, CMD autorun & macros
+│   ├── themes/                     # Text-only .theme INI files (basic, high-contrast)
+│   └── bin/                        # Windows PATH helpers & launchers
+├── linux/                          # Linux / WSL / Termux home & XDG configs
+│   ├── .config/                    # Mirrors ~/.config/ (symlink / stow ready)
+│   │   ├── nvim/                   # Neovim config
+│   │   ├── git/                    # Git config & global ignore
+│   │   └── shell/                  # .bashrc, aliases, env, prompt
+│   └── bin/                        # ~/.local/bin helpers
+├── browsers/                       # Browser configs, flags & launch automation
+│   ├── supermium/                  # launch.cmd, flags, prefs, extensions
+│   ├── chromium/                   # Shared Chromium policies & switches
+│   └── firefox/                    # user.js, userChrome.css, policies
+├── scripts/                        # Purpose-driven scripts & tool extensions
+│   ├── tools/
+│   │   └── tampermonkey/           # *.user.js scripts (global, AI chats, sites)
+│   ├── automation/                 # Routine task & feature-adding scripts
+│   └── setup/                      # Fresh-machine bootstrap & package lists
+├── docs/                           # Quick references & system notes
+│   ├── cheatsheets/                # Shell, git, gh, shortcuts, regex
+│   └── notes/                      # Browser flags, registry paths, quirks
+└── templates/                      # Starter skeletons (.reg, .user.js, scripts)
 ```
