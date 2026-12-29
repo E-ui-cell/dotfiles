@@ -1,21 +1,21 @@
 # dotfiles
 
-OS configs, system tweaks, browser setups, automation tools, and quick references — organized by **platform and purpose**, not language.
+OS configs, system tweaks, browser setups, automation tools, and quick references — using **literal target paths** for direct deployment.
 
 ## Structure
 
 ```text
 dotfiles/
-├── windows/                        # Windows settings, themes & PATH tools
-│   ├── settings/
-│   │   ├── regfiles/               # Modular .reg tweaks by category
-│   │   │   ├── explorer/           # Context menus, folder views, hidden files
-│   │   │   ├── system/             # Env vars, services, startup, UAC, long paths
-│   │   │   ├── performance/        # Animations, visual effects, priority
-│   │   │   ├── privacy/            # Telemetry, tracking, background bloat
-│   │   │   └── revert/             # Clean rollback .reg files
-│   │   ├── shell/                  # Clink settings, CMD aliases, PowerShell profile
-│   │   └── lf/                     # lf (r27) lfrc, colors, icons
+├── windows/                        # Windows configs, registry tweaks & themes
+│   ├── USERPROFILE/                # Mirrors %USERPROFILE%\ (e.g. aliases.cmd)
+│   ├── APPDATA/                    # Mirrors %APPDATA%\ (Roaming app configs)
+│   ├── LOCALAPPDATA/               # Mirrors %LOCALAPPDATA%\ (e.g. lf/, clink/)
+│   ├── regfiles/                   # Modular .reg tweaks by category
+│   │   ├── explorer/               # Context menus, folder views, hidden files
+│   │   ├── system/                 # Env vars, services, startup, UAC, long paths
+│   │   ├── performance/            # Animations, visual effects, priority
+│   │   ├── privacy/                # Telemetry, tracking, background bloat
+│   │   └── revert/                 # Clean rollback .reg files
 │   ├── themes/                     # Text-only .theme INI files (basic, high-contrast)
 │   └── bin/                        # Windows PATH helpers & launchers
 ├── linux/                          # Linux / WSL / Termux home & XDG configs
