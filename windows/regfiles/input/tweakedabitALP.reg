@@ -1,0 +1,26 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software]
+
+[HKEY_CURRENT_USER\Software\Alps]
+
+[HKEY_CURRENT_USER\Software\Alps\Apoint]
+
+[HKEY_CURRENT_USER\Software\Alps\Apoint\TouchGuard]
+"TypingOffFunctionUI"=dword:00000003
+
+[HKEY_CURRENT_USER\Software\Alps\Apoint\Button]
+"EnableWheel"=dword:00000002
+
+[HKEY_CURRENT_USER\Software\Alps\Apoint\Gesture]
+"PanScroll_VH"="999"
+"PadScrollLines"="3"
+"CornerTapOffsetX"=dword:00000050
+
+[HKEY_CURRENT_USER\Software\Alps\Apoint\Stick]
+"SPScroll"=dword:00000001
+"SPTapTyping"=dword:00000001
+
+[HKEY_CURRENT_USER\Software\Alps\Apoint\InertialMovement]
+"EnableInertialMovement"=dword:00000000
+"EnableOnlyWhenDrag"=dword:00000000

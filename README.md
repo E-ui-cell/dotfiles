@@ -11,10 +11,12 @@ dotfiles/
 │   ├── APPDATA/                    # Mirrors %APPDATA%\ (Roaming app configs)
 │   ├── LOCALAPPDATA/               # Mirrors %LOCALAPPDATA%\ (e.g. lf/, clink/)
 │   ├── regfiles/                   # Modular .reg tweaks by category
+│   │   ├── browsers/               # Browser launch flags & URL handler tweaks
 │   │   ├── explorer/               # Context menus, folder views, hidden files
-│   │   ├── system/                 # Env vars, services, startup, UAC, long paths
+│   │   ├── input/                  # Mouse, touchpad, scroll wheel tweaks
 │   │   ├── performance/            # Animations, visual effects, priority
 │   │   ├── privacy/                # Telemetry, tracking, background bloat
+│   │   ├── system/                 # Env vars, services, startup, UAC, long paths
 │   │   └── revert/                 # Clean rollback .reg files
 │   ├── themes/                     # Text-only .theme INI files (basic, high-contrast)
 │   └── bin/                        # Windows PATH helpers & launchers

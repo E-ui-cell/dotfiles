@@ -1,0 +1,31 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\SYSTEM\ControlSet002\Enum\ACPI\PNP0F13\4&d381b3d&0\Device Parameters]
+"FlipFlopWheel"=dword:00000000
+
+[HKEY_LOCAL_MACHINE\SYSTEM\ControlSet002\Enum\HID\{00001124-0000-1000-8000-00805f9b34fb}_VID&00010000_PID&c0b3&Col02\8&82b766c&0&0001\Device Parameters]
+"FlipFlopWheel"=dword:00000000
+
+[HKEY_LOCAL_MACHINE\SYSTEM\ControlSet002\Enum\HID\VID_0000&PID_3821\6&264fa624&0&0000\Device Parameters]
+"FlipFlopWheel"=dword:00000000
+
+[HKEY_LOCAL_MACHINE\SYSTEM\ControlSet002\services\i8042prt\Parameters]
+"FlipFlopWheel"=dword:00000000
+
+[HKEY_LOCAL_MACHINE\SYSTEM\ControlSet002\services\mouclass\Parameters]
+"FlipFlopWheel"=dword:00000000
+
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Enum\ACPI\PNP0F13\4&d381b3d&0\Device Parameters]
+"FlipFlopWheel"=dword:00000000
+
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Enum\HID\{00001124-0000-1000-8000-00805f9b34fb}_VID&00010000_PID&c0b3&Col02\8&82b766c&0&0001\Device Parameters]
+"FlipFlopWheel"=dword:00000000
+
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Enum\HID\VID_0000&PID_3821\6&264fa624&0&0000\Device Parameters]
+"FlipFlopWheel"=dword:00000000
+
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\services\i8042prt\Parameters]
+"FlipFlopWheel"=dword:00000000
+
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\services\mouclass\Parameters]
+"FlipFlopWheel"=dword:00000000
