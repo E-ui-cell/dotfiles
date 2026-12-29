@@ -1,0 +1,75 @@
+# vi: ft=conf
+# Robust Windows Native configuration for lf (r27)
+set shell cmd
+set shellopts ''
+set ifs "\n"
+set scrolloff 2
+
+# Basic Mappings
+map <enter> shell
+map x $$f
+map X !$f
+map o &start "" "$f"
+map O &start "" "$f"
+map zp :set preview!
+map ; read
+map '`' !true
+
+# Scrolling & Navigation
+map f half-down
+map b half-up
+map <c-f> page-down
+map <c-b> page-up
+
+# Config Editing (uses Notepad)
+cmd editconfig ${{
+    start notepad "%localappdata%\lf\lfrc"
+}}
+map '.' :editconfig ; source %localappdata%\lf\lfrc
+
+# Trash command using lf variables ($fx)
+cmd trash ${{
+    powershell -Command "Add-Type -AssemblyName Microsoft.VisualBasic; [Microsoft.VisualBasic.FileIO.FileSystem]::DeleteFile('$fx', 'OnlyErrorDialogs', 'SendToRecycleBin')"
+}}
+map <delete> trash
+
+# Archive Extraction using full path to 7-Zip
+cmd extract ${{
+    "C:\Program Files\7-Zip\7z.exe" x $f
+}}
+
+# View file with Notepad / Editor
+map I $start notepad $f
+
+# Keybindings & Mappings from deb12dots
+map V push :$notepad<space>$fx<enter>
+map gc calcdirsize
+map <c-space> :calcdirsize ; down
+
+map <backspace> set hidden!
+map <backspace2> set hidden!
+cmap <up> cmd-history-next
+cmap <down> cmd-history-prev
+
+map <f-6> push :rename<space> 
+map <f-7> push $mkdir<space>
+map <c-c> push :quit<enter>
+
+map <insert> :toggle ; down
+map ZQ quit
+map ZZ quit
+
+# Settings
+set incsearch
+set smartcase
+set ignorecase
+set anchorfind
+set findlen 1
+set tabstop 4
+set icons
+set mouse
+set preview
+set hidden
+set info 'size'
+
+echomsg Hello!

@@ -14,7 +14,8 @@ dotfiles/
 │   │   │   ├── performance/        # Animations, visual effects, priority
 │   │   │   ├── privacy/            # Telemetry, tracking, background bloat
 │   │   │   └── revert/             # Clean rollback .reg files
-│   │   └── shell/                  # PowerShell profile, CMD autorun & macros
+│   │   ├── shell/                  # Clink settings, CMD aliases, PowerShell profile
+│   │   └── lf/                     # lf (r27) lfrc, colors, icons
 │   ├── themes/                     # Text-only .theme INI files (basic, high-contrast)
 │   └── bin/                        # Windows PATH helpers & launchers
 ├── linux/                          # Linux / WSL / Termux home & XDG configs
